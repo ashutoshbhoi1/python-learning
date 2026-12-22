@@ -1,0 +1,15 @@
+# The value of the existing key will be updated.
+d = {}
+name = input("enter name\n")
+lang = input("enter language\n")
+d.update({name: lang})
+name =  input("enter name\n")
+lang = input("enter language\n")
+d.update({name: lang})
+name = input("enter name\n")
+lang = input("enter language\n")
+d.update({name: lang})
+name = input("enter name\n")
+lang = input("enter language\n")
+d.update({name: lang})
+print(d)

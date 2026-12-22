@@ -1,0 +1,15 @@
+# Nothing will happen, and it will behave just like Problem 6 since the value can be the same.
+d = {}
+name = input("enter name\n")
+lang = input("enter language\n")
+d.update({name: lang})
+name =  input("enter name\n")
+lang = input("enter language\n")
+d.update({name: lang})
+name = input("enter name\n")
+lang = input("enter language\n")
+d.update({name: lang})
+name = input("enter name\n")
+lang = input("enter language\n")
+d.update({name: lang})
+print(d)

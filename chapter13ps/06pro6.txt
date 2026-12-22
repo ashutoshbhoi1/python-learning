@@ -1,0 +1,13 @@
+"""
+This file is only for commands to run on your system.
+First export your current environment packages: pip freeze > requirements.txt.
+It uses Python's built-in venv module to create a virtual environment named ashutosh (used here as an example; you can use any name instead), then installs packages from requirements.txt.
+Create ashutosh:
+  Linux/macOS: python3 -m venv ashutosh
+  Windows: python -m venv ashutosh
+Activate ashutosh:
+  Linux/macOS: source ashutosh/bin/activate
+  Windows: ashutosh\Scripts\activate
+Install from requirements.txt:
+  pip install -r requirements.txt
+"""

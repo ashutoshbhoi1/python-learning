@@ -1,0 +1,7 @@
+f = open("file.txt")
+l1 = f.readline()
+print(l1)
+l2 = f.readline()
+print(l2)
+print(type(l1), type(l2))
+f.close()
