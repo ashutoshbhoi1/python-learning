@@ -1,8 +1,10 @@
-import os, speech, commands, news
+# built for termux on android.
+import os, speech, commands, news, ai
 def main():
     speech.speak("Initialising Jarvis.")
     while True:
-        cmd = speech.listen().strip().strip('"').strip().lower()
+        # To use the function "listen" make sure you've installed termux.api package and app on your phone.
+#        cmd = speech.listen().strip().strip('"').strip().lower()
         if not cmd:
             continue
         try:
@@ -20,6 +22,8 @@ def main():
                     speech.speak("Sorry, I don't know this track. You can check and add it to the MUSIC dictionary in commands.py.")
             elif "news" in cmd:
                 news.read_news(cmd)
+            else:
+                reply = ai.ask(cmd, "You are Jarvis, a helpful AI assistant built for Termux; keep your answers short and clear.")
         except IndexError:
             speech.speak("Please say the name after the command.")
 if __name__ == "__main__":
