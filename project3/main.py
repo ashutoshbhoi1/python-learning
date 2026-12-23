@@ -4,7 +4,7 @@ def main():
     speech.speak("Initialising Jarvis.")
     while True:
         # To use the function "listen" make sure you've installed termux.api package and app on your phone.
-#        cmd = speech.listen().strip().strip('"').strip().lower()
+        cmd = speech.listen().strip().strip('"').strip().lower()
         if not cmd:
             continue
         try:
